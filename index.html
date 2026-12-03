@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <title>Privacy Policy</title>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #ffffff;
+      --text: #1d1d1f;
+      --secondary: #86868b;
+      --border: #e5e5ea;
+      --link: #007aff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #161618;
+        --text: #f5f5f7;
+        --secondary: #98989d;
+        --border: #38383a;
+        --link: #0a84ff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    h1 {
+      font-size: 36px;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin: 8px 0 16px;
+    }
+
+    h2 {
+      font-size: 21px;
+      margin: 32px 0 8px;
+    }
+
+    p {
+      margin: 8px 0 16px;
+    }
+
+    .app-name {
+      color: var(--secondary);
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .updated {
+      color: var(--secondary);
+      font-size: 14px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--link);
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 32px 20px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="app-name" data-app-name>The application</div>
+
+    <h1>Privacy Policy</h1>
+
+    <p class="updated">
+      Last updated: December 3, 2026
+    </p>
+
+    <p>
+      This Privacy Policy describes how
+      <strong data-app-name>the application</strong>
+      handles user information.
+    </p>
+
+    <h2>Data Collection</h2>
+
+    <p>
+      The application does not collect, transmit,
+      sell, or share personal information.
+      No account or registration is required
+      to use the application.
+    </p>
+
+    <h2>Local Data Storage</h2>
+
+    <p>
+      All application data and preferences are
+      stored locally on your device.
+      The developer does not have access
+      to this data.
+    </p>
+
+    <h2>Third-Party Services</h2>
+
+    <p>
+      The application does not use third-party
+      analytics, advertising, or tracking services.
+    </p>
+
+    <h2>Data Retention and Deletion</h2>
+
+    <p>
+      Application data is retained locally
+      on your device. You can delete locally
+      stored application data by deleting
+      the application from your device.
+    </p>
+
+    <h2>Children's Privacy</h2>
+
+    <p>
+      The application does not knowingly collect
+      personal information from anyone,
+      including children.
+    </p>
+
+    <h2>Changes to This Privacy Policy</h2>
+
+    <p>
+      This Privacy Policy may be updated from
+      time to time. Any changes will be published
+      on this page.
+    </p>
+
+    <h2>Contact</h2>
+
+    <p>
+      If you have any questions regarding
+      this Privacy Policy, please contact:
+      <br>
+      <a href="mailto:YOUR_EMAIL@example.com">
+        YOUR_EMAIL@example.com
+      </a>
+    </p>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(
+      window.location.search
+    );
+
+    const appName = params.get('app')?.trim();
+
+    if (appName) {
+      document
+        .querySelectorAll('[data-app-name]')
+        .forEach((element) => {
+          element.textContent = appName;
+        });
+
+      document.title = `${appName} — Privacy Policy`;
+    }
+  </script>
+</body>
+</html>
